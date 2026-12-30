@@ -3,52 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#552d87">
+  <meta name="theme-color" content="#282828">
   <meta name="description" content="Shifin PTV, PTV Group. Call, WhatsApp, email or save the contact, and see the group's companies.">
+  <link rel="icon" href="assets/ptv-logo.svg">
   <title>Shifin PTV | PTV Group</title>
   <style>
     @font-face{font-family:Inter;src:url(assets/inter-400.ttf) format("truetype");font-weight:400;font-display:swap}
     @font-face{font-family:Inter;src:url(assets/inter-500.ttf) format("truetype");font-weight:500;font-display:swap}
     @font-face{font-family:Inter;src:url(assets/inter-600.ttf) format("truetype");font-weight:600;font-display:swap}
     @font-face{font-family:Montserrat;src:url(assets/montserrat-600.ttf) format("truetype");font-weight:600;font-display:swap}
-    /* purple and green are the logo's own colours */
-    :root{--purple:#552d87;--deep:#3f2066;--green:#4a9e45;--green-ink:#357a31;--mint:#a8e3a2;--ink:#211a2e;--soft:#6d6777;--line:#ebe8f0;--tint:#f5f2f9}
+    /* dark grey is the PTV logo's own colour */
+    :root{--brand:#282828;--deep:#161616;--accent:#5c5c5c;--mint:#c9c9c9;--ink:#1f1f1f;--soft:#6b6b6b;--line:#e8e8e8;--tint:#f3f3f3}
     *{box-sizing:border-box;margin:0;padding:0}
-    body{background:#f1eff4;color:var(--ink);font:400 15px/1.5 Inter,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;padding:16px}
+    body{background:#ececec;color:var(--ink);font:400 15px/1.5 Inter,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;padding:16px}
     a{color:inherit;text-decoration:none}
     svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
-    :focus-visible{outline:2px solid var(--green);outline-offset:3px}
+    :focus-visible{outline:2px solid var(--brand);outline-offset:3px}
 
-    .card{max-width:440px;margin:0 auto;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #2c134a14,0 2px 8px #2c134a0a}
-    .brand{display:flex;justify-content:center;padding:22px 24px 20px}
-    .brand img{display:block;width:176px;height:auto}
-    .identity{position:relative;overflow:hidden;background:var(--purple);color:#fff;text-align:center;padding:30px 24px 28px;border-top:3px solid var(--green)}
+    .card{max-width:440px;margin:0 auto;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 50px #00000017,0 2px 8px #0000000d}
+    .brand{display:flex;justify-content:center;padding:26px 24px 0;background:var(--brand)}
+    .brand img{display:block;width:84px;height:84px}
+    .identity{position:relative;overflow:hidden;background:var(--brand);color:#fff;text-align:center;padding:24px 24px 28px}
     .identity::after{content:"";position:absolute;width:300px;height:300px;right:-170px;bottom:-190px;border:34px solid #ffffff0d;border-radius:50%}
-    .avatar{display:block;width:112px;height:112px;margin:0 auto 16px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 22px #1d0a3550}
+    .avatar{display:block;width:112px;height:112px;margin:0 auto 16px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 22px #00000066}
     h1{font:600 28px/1.2 Montserrat,Inter,sans-serif;letter-spacing:-.01em}
     .eyebrow{margin-top:6px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
     .intro{max-width:30ch;margin:12px auto 0;font-size:13px;color:#ffffffcc}
 
     main{padding:20px 20px 24px}
-    .save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:0;border-radius:12px;background:var(--purple);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s}
+    .save{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:50px;border:0;border-radius:12px;background:var(--brand);color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s}
     .save:hover{background:var(--deep)}
     .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
-    .actions a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 0 10px;border-radius:12px;background:var(--tint);color:var(--purple);font-size:12px;font-weight:600;transition:background .2s}
-    .actions a:hover{background:#ebe5f4}
+    .actions a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 0 10px;border-radius:12px;background:var(--tint);color:var(--brand);font-size:12px;font-weight:600;transition:background .2s}
+    .actions a:hover{background:#e8e8e8}
 
     section{margin-top:28px}
-    h2{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--purple)}
+    h2{display:flex;align-items:center;gap:10px;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brand)}
     h2::after{content:"";flex:1;height:1px;background:var(--line)}
     ul{list-style:none}
     li{border-bottom:1px solid var(--line)}
     .row{display:flex;align-items:center;gap:12px;min-height:46px}
     .glyph{display:none}
-    .row>svg{margin-left:auto;color:var(--purple)}
-    .no{width:20px;font-size:11px;font-weight:600;color:var(--green-ink);font-variant-numeric:tabular-nums}
+    .row>svg{margin-left:auto;color:var(--brand)}
+    .no{width:20px;font-size:11px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
     .company{font-size:14px;font-weight:500}
     .num{display:block;font-size:12px;font-weight:400;line-height:1.3;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
-    a.row:hover .company,a.row:hover b{color:var(--purple)}
-    .icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--purple);flex:none}
+    a.row:hover .company,a.row:hover b{color:var(--brand)}
+    .icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--brand);flex:none}
     .detail{min-width:0}
     .detail small{display:block;font-size:11px;color:var(--soft);line-height:1.3}
     .detail b{display:block;font-size:14px;font-weight:500;overflow-wrap:anywhere}
@@ -56,13 +57,13 @@
     footer{margin-top:24px;text-align:center;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
 
     @media(max-width:899px){
-      .brand{position:relative;z-index:1;background:var(--purple);padding:calc(24px + env(safe-area-inset-top)) 24px 0;height:calc(160px + env(safe-area-inset-top));align-items:flex-start}
-      .brand img{width:168px}
+      .brand{position:relative;z-index:1;background:var(--brand);padding:calc(22px + env(safe-area-inset-top)) 24px 0;height:calc(184px + env(safe-area-inset-top));align-items:flex-start}
+      .brand img{width:80px;height:80px}
       .identity{overflow:visible;background:none;color:var(--ink);padding:0 24px;border:0}
       .identity::after{display:none}
-      .avatar{position:relative;z-index:2;width:128px;height:128px;margin:-64px auto 14px;border:4px solid #fff;box-shadow:0 10px 28px #2c134a33}
+      .avatar{position:relative;z-index:2;width:128px;height:128px;margin:-64px auto 14px;border:4px solid #fff;box-shadow:0 10px 28px #00000033}
       h1{font-size:28px;color:var(--deep)}
-      .eyebrow{color:var(--green-ink)}
+      .eyebrow{color:var(--accent)}
       .intro{margin-top:10px;font-size:14px;color:var(--soft)}
       main{padding:22px 20px calc(96px + env(safe-area-inset-bottom))}
 
@@ -72,8 +73,8 @@
       .actions{margin-top:0;gap:4px}
       .actions a{gap:8px;padding:0;background:none;font-weight:500;color:var(--ink)}
       .actions a:hover{background:none}
-      .actions svg{box-sizing:content-box;width:22px;height:22px;padding:16px;border-radius:50%;background:var(--tint);color:var(--purple);transition:transform .15s,background .15s}
-      .actions a:active svg{transform:scale(.93);background:#e6def2}
+      .actions svg{box-sizing:content-box;width:22px;height:22px;padding:16px;border-radius:50%;background:var(--tint);color:var(--brand);transition:transform .15s,background .15s}
+      .actions a:active svg{transform:scale(.93);background:#e2e2e2}
 
       section{margin-top:32px}
       h2{margin-bottom:14px}
@@ -81,10 +82,10 @@
       .companies li{border:1px solid var(--line);border-radius:16px}
       .companies li.row,.companies a.row{position:relative;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:108px;height:100%;padding:14px}
       .companies .no{display:none}
-      .glyph{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--purple)}
+      .glyph{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--brand)}
       .glyph svg{width:21px;height:21px}
       .company{font-size:13.5px;font-weight:600;line-height:1.3}
-      .companies li:first-child{background:var(--purple);border-color:var(--purple);color:#fff}
+      .companies li:first-child{background:var(--brand);border-color:var(--brand);color:#fff}
       .companies li:first-child .glyph{background:#ffffff1f;color:#fff}
       .companies li:first-child .company{color:#fff}
       .companies .out{position:absolute;top:14px;right:14px;color:#fff}
@@ -102,9 +103,9 @@
     @media(min-width:900px){
       body{min-height:100vh;display:grid;place-items:center;padding:32px}
       .card{width:100%;max-width:940px;display:grid;grid-template-columns:340px minmax(0,1fr)}
-      aside{display:flex;flex-direction:column;background:var(--purple)}
-      .brand{background:#fff;padding:32px 24px 30px}
-      .brand img{width:204px}
+      aside{display:flex;flex-direction:column;background:var(--brand)}
+      .brand{padding:40px 24px 0}
+      .brand img{width:96px;height:96px}
       .identity{flex:1;display:flex;flex-direction:column;justify-content:center}
       .avatar{width:136px;height:136px}
       main{padding:36px 40px 30px}
@@ -116,7 +117,7 @@
 <body>
   <div class="card">
     <aside>
-      <a class="brand" href="https://ptvrmc.com/" target="_blank" rel="noopener"><picture><source media="(max-width:899px)" srcset="assets/ptvrmc-logo-white.svg"><img src="assets/ptvrmc-logo.svg" width="206" height="62" alt="PTV RMC, Strength for Builders"></picture></a>
+      <div class="brand"><img src="assets/ptv-logo-white.svg" width="88" height="88" alt="PTV Group"></div>
       <header class="identity">
         <img class="avatar" src="assets/shifin.jpg" width="440" height="440" alt="Shifin PTV">
         <h1>Shifin PTV</h1>
