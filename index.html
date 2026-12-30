@@ -46,6 +46,7 @@
     .row>svg{margin-left:auto;color:var(--purple)}
     .no{width:20px;font-size:11px;font-weight:600;color:var(--green-ink);font-variant-numeric:tabular-nums}
     .company{font-size:14px;font-weight:500}
+    .num{display:block;font-size:12px;font-weight:400;line-height:1.3;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
     a.row:hover .company,a.row:hover b{color:var(--purple)}
     .icon{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--purple);flex:none}
     .detail{min-width:0}
@@ -87,6 +88,10 @@
       .companies li:first-child .glyph{background:#ffffff1f;color:#fff}
       .companies li:first-child .company{color:#fff}
       .companies .out{position:absolute;top:14px;right:14px;color:#fff}
+      .companies .dial{position:absolute;top:14px;right:14px;margin:0}
+      .companies a.row:active{background:var(--tint);border-radius:15px}
+      .companies li:first-child a.row:active{background:var(--deep)}
+      .num{margin-top:3px}
 
       .contact ul{border:1px solid var(--line);border-radius:16px;overflow:hidden}
       .contact li:last-child{border:0}
@@ -132,11 +137,11 @@
         <h2 id="companies">Our companies</h2>
         <ul>
           <li><a class="row" href="https://ptvrmc.com/" target="_blank" rel="noopener"><span class="no">01</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M3 17h2m4 0h6m4 0h2v-5l-3-3h-3v8"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M4 13 3 9l8-4 3 6-2 2Z"/></svg></i><span class="company">PTV RMC</span><svg class="out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
-          <li class="row"><span class="no">02</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3 3.5 7.5 12 12l8.500-4.500L12 3ZM3.500 7.500v9L12 21l8.500-4.500v-9M12 12v9"/></svg></i><span class="company">PTV Granites</span></li>
+          <li><a class="row" href="tel:+917306463313"><span class="no">02</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M12 3 3.5 7.5 12 12l8.500-4.500L12 3ZM3.500 7.500v9L12 21l8.500-4.500v-9M12 12v9"/></svg></i><span class="company">PTV Granites<small class="num">+91 73064 63313</small></span><svg class="dial" viewBox="0 0 24 24"><path d="M7 3H4.8A1.8 1.8 0 0 0 3 4.9C3.6 13.8 10.2 20.4 19.1 21a1.8 1.8 0 0 0 1.9-1.8V17l-5-1.2-1.5 2a15 15 0 0 1-6.4-6.4l2-1.5L9 5 7 3Z"/></svg></a></li>
           <li class="row"><span class="no">03</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M5 17H2V6h11v11H9m4-8h5l4 4v4h-2m-4 0h-3"/><circle cx="7" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></svg></i><span class="company">PTV Transportation</span></li>
           <li class="row"><span class="no">04</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 9.500V20h14V9.500M10 20v-5h4v5"/></svg></i><span class="company">PTV Real Estate</span></li>
-          <li class="row"><span class="no">05</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6.500 7h5v4h-5zM14 10h2a2 2 0 0 1 2 2v4a1.500 1.500 0 0 0 3 0V8l-3-3"/></svg></i><span class="company">PTV Petro Station</span></li>
-          <li class="row"><span class="no">06</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M7 3 3 21M17 3l4 18M12 4v3m0 4v3m0 4v2"/></svg></i><span class="company">PTV Roadways</span></li>
+          <li><a class="row" href="tel:+919037994141"><span class="no">05</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M3 21h12M6.500 7h5v4h-5zM14 10h2a2 2 0 0 1 2 2v4a1.500 1.500 0 0 0 3 0V8l-3-3"/></svg></i><span class="company">PTV Petro Station<small class="num">+91 90379 94141</small></span><svg class="dial" viewBox="0 0 24 24"><path d="M7 3H4.8A1.8 1.8 0 0 0 3 4.9C3.6 13.8 10.2 20.4 19.1 21a1.8 1.8 0 0 0 1.9-1.8V17l-5-1.2-1.5 2a15 15 0 0 1-6.4-6.4l2-1.5L9 5 7 3Z"/></svg></a></li>
+          <li><a class="row" href="tel:+916238888027"><span class="no">06</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M7 3 3 21M17 3l4 18M12 4v3m0 4v3m0 4v2"/></svg></i><span class="company">PTV Roadways<small class="num">+91 62388 88027</small></span><svg class="dial" viewBox="0 0 24 24"><path d="M7 3H4.8A1.8 1.8 0 0 0 3 4.9C3.6 13.8 10.2 20.4 19.1 21a1.8 1.8 0 0 0 1.9-1.8V17l-5-1.2-1.5 2a15 15 0 0 1-6.4-6.4l2-1.5L9 5 7 3Z"/></svg></a></li>
           <li class="row"><span class="no">07</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="M6 18C5 10 10 5 20 4c0 10-5 15-14 14ZM4 21c2-5 5-8 10-11"/></svg></i><span class="company">PTV Rubber Estate</span></li>
           <li class="row"><span class="no">08</span><i class="glyph"><svg viewBox="0 0 24 24"><path d="m2 19 7-12 4 7 3-4 6 9H2Z"/></svg></i><span class="company">PTV Quarry</span></li>
         </ul>
